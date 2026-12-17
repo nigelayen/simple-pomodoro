@@ -1,4 +1,4 @@
-# Pomodoro
+# Simple Pomodoro
 
 A simple Pomodoro timer for the macOS menu bar. When a session ends you get a popup and a sound. The color scheme is red, white and black.
 
