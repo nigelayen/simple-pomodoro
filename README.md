@@ -2,8 +2,6 @@
 
 A simple Pomodoro timer for the macOS menu bar. When a session ends you get a popup and a sound. The color scheme is red, white and black.
 
-See [PRD.md](PRD.md) for the full requirements.
-
 ## Features
 
 - Live `MM:SS` countdown in the menu bar; no Dock icon
