@@ -15,6 +15,7 @@ See [PRD.md](PRD.md) for the full requirements.
 
 ## Requirements
 
+- Apple silicon Mac (arm64 only; no Intel/Rosetta)
 - macOS 13+
 - Swift 5.9+ toolchain (Xcode or Command Line Tools)
 
