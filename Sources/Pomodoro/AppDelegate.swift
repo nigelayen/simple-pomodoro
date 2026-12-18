@@ -64,11 +64,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 
     private func updateStatusItem() {
         guard let button = statusItem.button else { return }
-        let symbol = engine.phase.isBreak ? "cup.and.saucer.fill" : "timer"
-        let image = NSImage(systemSymbolName: symbol, accessibilityDescription: "Pomodoro")
-        image?.isTemplate = engine.state == .idle
-        button.image = image
-        button.contentTintColor = engine.state == .idle ? nil : (engine.phase.isBreak ? nil : Theme.nsRed)
+        // Palm tree when idle; waving flag while running (frozen when paused).
+        button.image = engine.state == .idle ? Icons.palmTree : Icons.flag(at: Date.timeIntervalSinceReferenceDate)
 
         if engine.state == .idle {
             button.title = ""
